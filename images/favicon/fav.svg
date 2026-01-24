@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg width="180" height="180" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g>
+    <path d="M150 0C166.571 0 180 13.4292 180 30L180 150C180 166.571 166.571 180 150 180L30 180C13.4292 180 0 166.571 0 150L0 30C0 13.4292 13.4292 0 30 0L150 0Z" fill="#0145F5" />
+    <rect width="23.4" height="90" fill="#ECF0FF" fill-rule="evenodd" transform="translate(45 45)" />
+    <path d="M21.123 0L48.6001 0L27.4771 45L48.6001 90L21.123 90L0 45L21.123 0Z" fill="#ECF0FF" fill-rule="evenodd" transform="translate(86.4 45)" />
+  </g>
+</svg>

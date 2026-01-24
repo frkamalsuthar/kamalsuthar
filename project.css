@@ -1,0 +1,85 @@
+/* FONTS */
+
+@font-face {
+    font-family: 'Inter';
+    src: url(fonts/Inter.woff2);
+}
+
+/* FONTS */
+
+/* ROOT */
+
+:root {
+    --primary-color: #ECF0FF;
+    --primary-color-light: #DBE4FE;
+    --secondary-color: #111827;
+    --secondary-color-light: #363E4B;
+    --blue-color: #0145F5;
+}
+
+/* ROOT */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Inter';
+}
+
+::selection {
+    color: var(--primary-color);
+    background: var(--blue-color);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    color: var(--secondary-color);
+    background-color: var(--primary-color-light);
+}
+
+section {
+    padding: 40px 20px;
+}
+
+section .wrapper {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section .wrapper .heading {
+    padding: 0px 10px;
+    border-left: 5px solid var(--blue-color);
+    margin-bottom: 40px;
+}
+
+section .wrapper .heading h2 {
+    font-size: 36px;
+}
+
+.project .project-wrapper .project-content {
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    border-radius: 8px;
+    background: var(--secondary-color-light);
+    padding: 20px;
+}
+
+.project .project-wrapper .project-content img {
+    width: 100%;
+    border-radius: 8px;
+    transition: 0.3s;
+    filter: grayscale(100%);
+    cursor: pointer;
+}
+
+.project .project-wrapper .project-content img:hover {
+    filter: grayscale(0%);
+}
